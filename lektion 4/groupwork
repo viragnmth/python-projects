@@ -1,0 +1,10 @@
+ålder= int(input("Hur gammal är du?" ))
+print("Din maxpuls är", 220 - ålder, "slag per minut.")
+
+
+tal1= float(input("skriv det första decimaltal"))
+tal2 = float(input("Skriv det andra talet: "))
+tal3 = float(input("Skriv det tredje talet: "))
+tal4 = float(input("Skriv det fjärde talet: "))
+summan= tal1 * tal2 * tal3 * tal4
+print("summan är:", summan)
